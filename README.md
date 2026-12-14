@@ -13,6 +13,11 @@ ESP32 medicine reminder and monitoring system with ST7735S TFT interface, interr
 
 Mentored for SMP Al Azhar Syifa Budi Cibinong at I-Rotation Malaysia, November 2026. **2nd Place, Best Future Technology.**
 
+### [TROPICHILIBOT](https://github.com/kevinjago2412/tropichilibot)
+Three-ESP32 agrobot and smart greenhouse for curly chili cultivation in a hot tropical region. Bluetooth controlled mecanum robot with a servo lowered soil probe, DHT11 and soil moisture telemetry over MQTT to Adafruit IO, and a relay executor for drip irrigation and ventilation fans, powered by a solar charged battery system.
+
+Developed by Tim ROMAP, MAN 4 Tasikmalaya. I mentored the team and architected the system.
+
 ### [VanaBoat](https://github.com/kevinjago2412/VanaBoat)
 Autonomous and remotely controlled robotic boat for vanname shrimp pond monitoring, with TDS, pH, and temperature sensing plus automatic feeding support.
 
@@ -38,7 +43,7 @@ Autonomous and remotely controlled robotic boat for vanname shrimp pond monitori
 | Sensors | HX711, MAX30102, NEO-6M GPS, HC-SR04, DHT11, TCRT5000, soil moisture, pH, TDS, EC, INA219 |
 | Displays and storage | SSD1306 OLED, ILI9341 TFT, ST7735S TFT, MicroSD, NVS flash |
 | Actuators and power | DC motors, L298N, L293D, TB6612FNG, MG996R and SG90 servos, LM2596, XL4015, LiPo and 18650 systems |
-| IoT and interfaces | WiFi station and access point modes, local web dashboards, Telegram bots, NTP, HTTP APIs |
+| IoT and interfaces | WiFi station and access point modes, MQTT, Bluetooth Classic, local web dashboards, Telegram bots, NTP, HTTP APIs |
 | Teaching | Project based robotics, competition mentoring, curriculum design, technical explanation for beginners |
 
 ## How I work
