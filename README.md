@@ -35,13 +35,16 @@ Three-ESP32 agrobot and smart greenhouse for curly chili cultivation in a hot tr
 
 **My role:** mentor and system architect for Tim ROMAP, MAN 4 Tasikmalaya. All three firmware units and prototype photos are in the repo.
 
+### [NUTRIVA](https://github.com/kevinjago2412/nutriva)
+
+AI Nutrition Virtual Assistant: ESP32 smart scale that weighs a meal category by category and calculates calories, carbohydrate, protein, fat, and fiber from a MicroSD JSON food database, with sequential auto calibration, median filtering, TFT interface, and optional LLM assessment. Mentored student team, **1st Place, Original Best Idea, I-Rotation Malaysia 2026.**
+
 ### [VanaBoat](https://github.com/kevinjago2412/VanaBoat)
 
 ESP32 robotic boat prototype for vannamei shrimp ponds: web based remote control, dual motor drive with smooth acceleration, and GPS position reporting. Water quality sensing and automatic feeding are the next documented milestones.
 
 ### In preparation
 
-- **NUTRIVA**, AI Nutrition Virtual Assistant: ESP32 nutrition weighing system with HX711 load cell, sequential auto calibration, median filtering, TFT interface, and a local JSON food database on MicroSD. **1st Place, Original Best Idea, I-Rotation Malaysia 2026.**
 - **MBGROW**: smart bokashi composting system that turns leftover school meal waste into garden soil, built around a 10 L airtight bucket, a separate weighing station, and a flat soil factory tray.
 
 ## What I can build for you
